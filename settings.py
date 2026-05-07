@@ -1,0 +1,17 @@
+WIDTH, HEIGHT = 1100, 760
+FPS = 60
+TILE = 40
+
+MAP_X = 150
+MAP_Y = 90
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+YELLOW = (255, 230, 0)
+BLUE = (0, 35, 220)
+RED = (255, 40, 40)
+GREEN = (0, 255, 100)
+ORANGE = (255, 165, 0)
+CYAN = (0, 220, 255)
+
+HIGH_SCORE_FILE = "highscore.txt"
